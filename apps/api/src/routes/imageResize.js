@@ -9,7 +9,7 @@ const router = express.Router();
 const upload = multer({
   storage: multer.memoryStorage(),
   limits: {
-    fileSize: 30 * 1024 * 1024, // 50 MB limit
+    fileSize: 40 * 1024 * 1024, // 50 MB limit
   },
 });
 
